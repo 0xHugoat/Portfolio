@@ -1,0 +1,33 @@
+@import "tailwindcss";
+
+:root{
+    --background: #FFFDF5;
+    --text-titre: #FC6C40;
+    --text: black;
+    --accent: #DEFC83;
+    --footer: #393233;
+    --text-footer: var(--background);
+}
+
+@theme inline {
+    --color-background: var(--background);
+    --color-text-titre: var(--text-titre);
+    --color-text: var(--text);
+    --color-accent: var(--accent);
+    --color-footer: var(--footer);
+    --color-text-footer: var(--text-footer);
+    --font-nohemi: "Nohemi", sans-serif;
+
+}
+@font-face {
+    font-family: "Nohemi";
+    src: url(../fonts/Nohemi-Regular-BF6a4e01a26b011.ttf) format("truetype");
+    font-weight: 400;
+    font-style: normal;
+}
+@font-face {
+    font-family: "Nohemi";
+    src: url(../fonts/Nohemi-Medium-BF6a4e01a26b011.ttf) format("truetype");
+    font-weight: 500;
+    font-style: normal;
+}
