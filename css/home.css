@@ -169,7 +169,6 @@ a {
 }
 
 .a-propos {
-  min-height: 100vh;
   padding: 120px 50px 80px;
 }
 
@@ -183,8 +182,8 @@ a {
 
 .titreAPropos {
   margin: 0;
-  font-size: clamp(48px, 8vw, 120px);
   line-height: 1;
+  font-size: 70px;
 }
 
 .TitleAPropos > div {
@@ -205,12 +204,119 @@ a {
 
 .a-propos {
   margin-top: 90px;
+  margin-bottom: 180px;
 }
-.titreAPropos{
-  font-size: 70px;
-}
+
 
 .TitleAPropos{
   display: flex;
 }
 
+.textAPropos{
+  display: flex;
+  gap: 30px;
+  font-size: 25px;
+  margin-top: 70px;
+}
+
+.feuille-gauche2 {
+  bottom: -850px;
+  left: 0;
+  width: 150px;
+  transform-origin: bottom left;
+  animation: leaf-left 1.1s 0.35s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.techStackTitre{
+font-size: 70px;
+}
+
+.tech-stack {
+  padding: 40px 50px 150px;
+  overflow: hidden;
+}
+
+.carousel {
+  position: relative;
+  display: block;
+  margin-inline: -50px;
+  padding-bottom: 88px;
+}
+
+.carousel-window {
+  width: 100%;
+  overflow: hidden;
+}
+
+.carousel-track {
+  display: flex;
+  gap: 24px;
+  will-change: transform;
+}
+
+.tech-card {
+  position: relative;
+  flex: 0 0 calc((100% - 192px) / 3);
+  min-height: 330px;
+  box-sizing: border-box;
+  padding: 28px 28px 34px;
+  border: 0;
+  border-radius: 15px;
+  background: transparent;
+  color: var(--color-secondary);
+  transition: transform 0.25s ease, border-color 0.25s ease;
+  background-color: #ffffff;
+}
+
+.tech-card:hover {
+  transform: translateY(-4px);
+  border-color: var(--color-primary);
+}
+
+.tech-card h2 {
+  margin: 48px 0 8px;
+  font-size: clamp(30px, 3vw, 46px);
+  line-height: 1;
+}
+
+.tech-card p {
+  margin: 0;
+  font-size: 16px;
+}
+
+.carousel-button {
+  position: absolute;
+  bottom: 0;
+  z-index: 2;
+  flex: none;
+  width: 54px;
+  height: 54px;
+  border: 0;
+  border-radius: 50%;
+  background: var(--color-accent-light);
+  color: var(--color-secondary);
+  font: inherit;
+  font-size: 28px;
+  line-height: 1;
+  cursor: pointer;
+  transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+.carousel-button--left {
+  right: 64px;
+}
+
+.carousel-button--right {
+  right: 0;
+}
+
+
+
+.carousel-button:focus-visible {
+  outline: 3px solid var(--color-secondary);
+  outline-offset: 4px;
+}
+
+.techStackInfo{
+  display: flex;
+}
