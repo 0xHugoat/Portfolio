@@ -51,8 +51,8 @@ if (carousel) {
             : window.matchMedia("(max-width: 900px)").matches ? 2 : 3;
         const gap = parseFloat(getComputedStyle(track).gap) || 0;
         cardWidth = track.firstElementChild.getBoundingClientRect().width + gap;
-        // Include the gap so the previous card, not just the empty spacing, is visible.
-        previewWidth = gap + Math.min(48, Math.max(0, cardWidth - gap) * 0.2);
+        previewWidth = parseFloat(getComputedStyle(carousel)
+            .getPropertyValue("--carousel-preview")) || 0;
         track.style.transform = `translateX(-${(cards.length + currentIndex) * cardWidth - previewWidth}px)`;
     }
 
