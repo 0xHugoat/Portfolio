@@ -1,0 +1,364 @@
+/* ? Page Contact */
+
+.contactSection {
+  position: relative;
+  overflow: hidden;
+  padding: 191px 63px 41px 68px;
+}
+
+.contactTitre {
+  position: relative;
+  z-index: 2;
+  margin: 0;
+  max-width: 860px;
+  font-size: clamp(40px, 7.65vw, 98px);
+  font-weight: 500;
+  line-height: 1.05;
+  color: var(--color-primary);
+}
+
+.contactTitreAnime {
+  display: flex;
+  align-items: center;
+  white-space: nowrap;
+}
+
+.feuilleDroiteContact {
+  top: 212px;
+  right: -17px;
+  width: 136px;
+  transform-origin: center right;
+  animation: leaf-right 1.1s 0.5s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.feuilleGaucheContact {
+  top: 533px;
+  left: -13px;
+  width: 143px;
+  transform-origin: bottom left;
+  animation: leaf-left 1.1s 0.35s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.contactGrille {
+  position: relative;
+  z-index: 2;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 500px;
+  align-items: start;
+  margin-top: 18px;
+}
+
+.contactColonne {
+  padding-left: 32px;
+}
+
+.contactTexte {
+  margin: 0;
+  max-width: 600px;
+  font-size: 20px;
+  line-height: 1.1;
+}
+
+.contactCoordonnees {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  margin-top: 19px;
+}
+
+.contactEmail {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  width: 411px;
+  height: 60px;
+  padding: 0 10px;
+  border: 2.5px solid var(--color-text);
+  border-radius: 30px;
+  font-size: 24px;
+  white-space: nowrap;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.contactEmail:hover {
+  background-color: var(--color-secondary);
+  color: var(--color-background);
+}
+
+.contactReseau {
+  display: grid;
+  place-items: center;
+  box-sizing: border-box;
+  width: 57px;
+  height: 57px;
+  border: 2.5px solid var(--color-text);
+  border-radius: 50%;
+}
+
+.contactReseau img {
+  display: block;
+  width: 34px;
+  height: 34px;
+  transition: transform 0.2s ease;
+}
+
+.contactCoordonnees a:last-child img {
+  width: 43px;
+  height: 43px;
+}
+
+.contactReseau:hover img {
+  transform: translateY(-3px);
+}
+
+.contactForm {
+  display: flex;
+  flex-direction: column;
+  padding-top: 25px;
+}
+
+.contactChamp {
+  display: flex;
+  flex-direction: column;
+}
+
+.contactChamp + .contactChamp {
+  margin-top: 25px;
+}
+
+.contactChamp label {
+  margin-bottom: 12px;
+  font-size: 25px;
+  line-height: 1;
+}
+
+.contactChamp input,
+.contactChamp textarea {
+  width: 100%;
+  box-sizing: border-box;
+  border: 0;
+  border-radius: 20px;
+  background-color: var(--color-accent);
+  color: var(--color-text);
+  font-family: var(--font-primary);
+  font-size: 20px;
+  padding: 0 24px;
+  box-shadow: 0 0 3px 0.5px rgba(0, 0, 0, 0.25);
+}
+
+.contactChamp input {
+  height: 64.5px;
+}
+
+.contactChamp textarea {
+  height: 177px;
+  padding: 20px 24px;
+  resize: vertical;
+}
+
+.contactChamp input:focus-visible,
+.contactChamp textarea:focus-visible {
+  outline: 2px solid var(--color-secondary);
+  outline-offset: 2px;
+}
+
+.contactEnvoyer {
+  align-self: flex-start;
+  margin-top: 32px;
+  width: 250px;
+  height: 63px;
+  border: 0;
+  border-radius: 30px;
+  background-color: var(--color-accent-light);
+  color: var(--color-text);
+  font-family: var(--font-primary);
+  font-size: 24px;
+  cursor: pointer;
+  transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+.contactEnvoyer:hover {
+  transform: translateY(-2px);
+  background-color: var(--color-secondary);
+  color: var(--color-background);
+}
+
+@media (max-width: 1024px) {
+  .contactSection {
+    padding: 130px 24px 60px;
+  }
+
+  .contactTitre {
+    max-width: 100%;
+  }
+
+  .contactGrille {
+    grid-template-columns: minmax(0, 1fr);
+    row-gap: 48px;
+    margin-top: 26px;
+  }
+
+  .contactColonne {
+    padding-left: 0;
+    padding-top: 0;
+  }
+
+  .contactCoordonnees {
+    flex-wrap: wrap;
+    gap: 16px;
+  }
+
+  .contactEmail {
+    width: 100%;
+    font-size: 20px;
+  }
+
+  .contactReseau {
+    width: 48px;
+    height: 48px;
+  }
+
+  .contactReseau img {
+    width: 28px;
+    height: 28px;
+  }
+
+  .contactCoordonnees a:last-child img {
+    width: 34px;
+    height: 34px;
+  }
+
+  .contactChamp label {
+    font-size: 20px;
+  }
+
+  .contactEnvoyer {
+    width: 100%;
+    font-size: 20px;
+  }
+
+  .feuilleDroiteContact {
+    top: 80px;
+    width: 100px;
+  }
+
+  .feuilleGaucheContact {
+    display: none;
+  }
+}
+
+@media (max-width: 600px) {
+  .contactSection {
+    padding: 110px 18px 50px;
+  }
+
+  .contactTitre {
+    font-size: clamp(28px, 8.6vw, 40px);
+  }
+
+  .contactTexte {
+    font-size: 17px;
+    line-height: 1.25;
+  }
+
+  .contactGrille {
+    row-gap: 34px;
+    margin-top: 22px;
+  }
+
+  .contactEmail {
+    height: 54px;
+    font-size: 15px;
+  }
+
+  .contactReseau {
+    width: 48px;
+    height: 48px;
+  }
+
+  .contactReseau img {
+    width: 26px;
+    height: 26px;
+  }
+
+  .contactCoordonnees a:last-child img {
+    width: 32px;
+    height: 32px;
+  }
+
+  .contactForm {
+    padding-top: 18px;
+  }
+
+  .contactChamp label {
+    font-size: 17px;
+    margin-bottom: 8px;
+  }
+
+  .contactChamp input {
+    height: 56px;
+  }
+
+  .contactChamp input,
+  .contactChamp textarea {
+    font-size: 16px;
+    padding: 0 18px;
+  }
+
+  .contactChamp textarea {
+    height: 150px;
+    padding: 16px 18px;
+  }
+
+  .contactChamp + .contactChamp {
+    margin-top: 18px;
+  }
+
+  .contactEnvoyer {
+    height: 56px;
+    margin-top: 24px;
+  }
+
+  .feuilleDroiteContact,
+  .feuilleGaucheContact {
+    display: none;
+  }
+}
+
+/* ? Retour d'envoi du formulaire (EmailJS) */
+
+.contactStatut {
+  display: none;
+  margin: 16px 0 0;
+  max-width: 500px;
+  font-size: 18px;
+  line-height: 1.3;
+}
+
+.contactStatut:not(:empty) {
+  display: block;
+}
+
+.contactStatut--succes {
+  color: #2f6b2f;
+}
+
+.contactStatut--erreur {
+  color: #b3261e;
+}
+
+.contactEnvoyer:disabled,
+.contactEnvoyer:disabled:hover {
+  background-color: var(--color-accent-light);
+  color: var(--color-text);
+  transform: none;
+  cursor: progress;
+  opacity: 0.7;
+}
+
+@media (max-width: 600px) {
+  .contactStatut {
+    font-size: 16px;
+  }
+}

@@ -1,6 +1,6 @@
 @font-face {
   font-family: "Nohemi";
-  src: url("../fonts/Nohemi-Regular-BF6a4e01a26b011.ttf")
+  src: url("../fonts/Nohemi-Regular.ttf")
     format("truetype");
   font-weight: 400;
   font-style: normal;
@@ -8,7 +8,7 @@
 }
 @font-face {
   font-family: "Nohemi";
-  src: url("../fonts/Nohemi-Medium-BF6a4e01a26b011.ttf")
+  src: url("../fonts/Nohemi-Medium.ttf")
     format("truetype");
   font-weight: 500;
   font-style: normal;
@@ -43,6 +43,7 @@ a {
   top: 40px;
   left: 0;
   width: 100%;
+  z-index: 100;
   display: flex;
   justify-content: space-between;
   align-items: center;
@@ -384,6 +385,157 @@ font-size: 70px;
 .flecheProjet {
   display: block;
   height: auto;
+}
+
+/* ? Partie : Projets */
+
+.projetsListe {
+  padding: 0 50px 70px;
+}
+
+.projetsGrille {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  column-gap: 115px;
+  row-gap: 56px;
+}
+
+.projetTitre {
+  margin: 0 0 14px;
+  font-size: 24px;
+  font-weight: 400;
+  line-height: 1;
+}
+
+.projetLien {
+  display: block;
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+.projetLien img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 500 / 304;
+  object-fit: cover;
+  border-radius: 20px;
+  transition: transform 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.projetCarte:hover .projetLien img {
+  transform: scale(1.03);
+}
+
+.projetVide {
+  width: 100%;
+  aspect-ratio: 500 / 304;
+  border-radius: 20px;
+  border: 1px solid rgba(57, 50, 51, 0.12);
+  background-color: var(--color-accent);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.06);
+}
+
+/* ? Partie : Made in France */
+
+.madeInFrance {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 16px;
+  padding: 0 50px 80px;
+}
+
+.madeInFrance img {
+  display: block;
+  width: 131px;
+  height: auto;
+}
+
+.madeInFrance p {
+  margin: 0;
+  font-size: 24px;
+  line-height: 1;
+}
+
+/* ? Partie : Footer / Contact */
+
+.footerContact {
+  background-color: var(--color-secondary);
+  color: var(--color-background);
+border-radius: 60px 60px 0 0;
+  padding: 56px 36px 64px;
+}
+
+.footerTitre {
+  margin: 0;
+  font-size: clamp(32px, 3.75vw, 48px);
+  font-weight: 500;
+  line-height: 1.1;
+}
+
+.footerTexte {
+  margin: 26px 0 0;
+  max-width: 590px;
+  font-size: 16px;
+  line-height: 1.35;
+}
+
+.footerContactLien {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 42px;
+  font-size: 26px;
+}
+
+.footerContactLien:hover {
+  text-decoration: underline;
+}
+
+.footerReseauxTitre {
+  margin: 34px 0 0;
+  font-size: 26px;
+  font-weight: 400;
+  line-height: 1;
+}
+
+.footerReseaux {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  margin-top: 20px;
+}
+
+.footerReseaux img {
+  display: block;
+  width: 24px;
+  height: 24px;
+  transition: transform 0.2s ease;
+}
+
+.footerReseaux a:hover img {
+  transform: translateY(-2px);
+}
+
+@media (max-width: 900px) {
+  .projetsGrille {
+    grid-template-columns: minmax(0, 1fr);
+    column-gap: 0;
+    row-gap: 50px;
+  }
+
+  .projetsListe {
+    padding: 0 24px 100px;
+  }
+
+  .madeInFrance {
+    padding: 40px 24px 90px;
+  }
+
+  .footerContact {
+    border-radius: 32px;
+    padding: 40px 24px 48px;
+  }
 }
 
 @media (max-width: 900px) {

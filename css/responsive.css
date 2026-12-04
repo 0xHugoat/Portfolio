@@ -1,0 +1,144 @@
+/* ? Couche responsive (ajoutée) — aucune règle existante n'est modifiée :
+   tout est dans des media queries, les feuilles d'origine restent intactes. */
+
+/* ? Les feuilles décoratives sont positionnées par rapport au viewport et
+   dépassent sur la droite : elles élargissaient la page (barre horizontale). */
+html {
+  overflow-x: hidden;
+}
+
+@media (max-width: 1024px) {
+  .navigations {
+    top: 26px;
+    font-size: 18px;
+  }
+
+  .nameLink {
+    margin-left: 24px;
+  }
+
+  .btnLink {
+    margin-right: 24px;
+    gap: 26px;
+  }
+
+  /* ? Hero accueil : le titre de 150px débordait de l'écran (coupé par overflow) */
+  .titrePrincipal {
+    font-size: clamp(34px, 12.4vw, 150px);
+    line-height: 1.02;
+  }
+
+  .titreSecondaire {
+    margin-top: 14px;
+    font-size: clamp(24px, 8.4vw, 64px);
+  }
+
+  /* ? Section À propos de l'accueil : 3 colonnes de texte comprimées */
+  .a-propos {
+    padding: 80px 20px 60px;
+    margin: 60px 0 110px;
+  }
+
+  .titreAPropos,
+  .titreProjet,
+  .techStackTitre {
+    font-size: clamp(28px, 7.6vw, 70px);
+  }
+
+  .TitleAPropos,
+  .TitleProjet {
+    gap: 14px;
+  }
+
+  .flecheAPropos,
+  .flecheProjet {
+    width: clamp(38px, 10vw, 64px);
+  }
+
+  .textAPropos {
+    flex-direction: column;
+    gap: 20px;
+    margin-top: 34px;
+    font-size: 17px;
+  }
+
+  .TitleProjet {
+    margin-top: 100px;
+  }
+
+  /* ? Feuilles calées en px pour la mise en page desktop : une fois les blocs
+     réorganisés elles tombaient au milieu du texte */
+  .feuille-gauche2,
+  .feuille-droite2,
+  .feuille-gauche3 {
+    display: none;
+  }
+
+  .Scroll {
+    bottom: 20px;
+  }
+
+  .Scroll h1 {
+    font-size: 12px;
+  }
+}
+
+@media (max-width: 700px) {
+  .navigations {
+    top: 18px;
+    font-size: 15px;
+  }
+
+  .nameLink {
+    margin-left: 16px;
+  }
+
+  .btnLink {
+    margin-right: 16px;
+    gap: 14px;
+  }
+
+  .feuille-gauche {
+    width: 64px;
+  }
+
+  .feuille-droite {
+    top: 22%;
+    width: 56px;
+  }
+
+  .flecheScroll {
+    width: 16px;
+  }
+
+  .projetsHero {
+    padding-top: 108px;
+  }
+
+  .footerContact {
+    border-radius: 24px;
+    padding: 30px 20px 36px;
+  }
+
+  .footerTitre {
+    font-size: 30px;
+  }
+
+  .footerContactLien,
+  .footerReseauxTitre {
+    font-size: 20px;
+  }
+
+  .footerContactLien {
+    margin-top: 28px;
+  }
+
+  .footerReseaux {
+    gap: 18px;
+  }
+
+  .footerReseaux img {
+    width: 22px;
+    height: 22px;
+  }
+}

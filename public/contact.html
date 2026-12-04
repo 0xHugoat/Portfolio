@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portfolio | Contact</title>
+    <link rel="stylesheet" href="../css/home.css" />
+    <link rel="stylesheet" href="../css/annimationHome.css" />
+    <link rel="stylesheet" href="../css/contact.css" />
+    <link rel="stylesheet" href="../css/responsive.css" />
+  </head>
+  <body>
+    <header>
+      <nav class="navigations">
+        <div class="nameLink">
+          <a href="index.html">Hugo Lamotte</a>
+        </div>
+        <div class="btnLink">
+          <a href="./a-propos.html">A-propos</a>
+          <a href="./projets.html">Projets</a>
+          <a href="./contact.html"  aria-current="page">Contact</a>
+        </div>
+      </nav>
+    </header>
+    <main>
+      <section class="contactSection">
+        <img
+          src="../assets/feuille-monstera-droite.png"
+          alt=""
+          class="feuille feuilleDroiteContact"
+        />
+        <img
+          src="../assets/feuille-monstera-gauche.png"
+          alt=""
+          class="feuille feuilleGaucheContact"
+        />
+
+        <h1 class="contactTitre">
+          Venez discuter de
+          <span class="contactTitreAnime"
+            >&ldquo;<span class="texteAnime">FRONTEND/BACKEND</span>&rdquo;</span
+          >
+        </h1>
+
+        <div class="contactGrille">
+          <div class="contactColonne">
+            <p class="contactTexte">
+              J'aimerais beaucoup donner vis à vos idées et envisager une
+              collaboration, répondre à vos questions ou simplement discuter.
+            </p>
+
+            <div class="contactCoordonnees">
+              <a class="contactEmail" href="mailto:contact.hugolamotte@gmail.com"
+                >contact.hugolamotte@gmail.com</a
+              >
+              <a class="contactReseau" href="" aria-label="LinkedIn">
+                <img src="../assets/icons/linkedin-noir.svg" alt="" />
+              </a>
+              <a class="contactReseau" href="" aria-label="GitHub">
+                <img src="../assets/icons/github-noir.svg" alt="" />
+              </a>
+            </div>
+          </div>
+
+          <form class="contactForm" action="" method="post">
+            <div class="contactChamp">
+              <label for="nom">Votre Nom</label>
+              <input id="nom" name="nom" type="text" autocomplete="name" required />
+            </div>
+            <div class="contactChamp">
+              <label for="email">Votre email</label>
+              <input
+                id="email"
+                name="email"
+                type="email"
+                autocomplete="email"
+                required
+              />
+            </div>
+            <div class="contactChamp">
+              <label for="message">Comment puis-je vous aider ?</label>
+              <textarea
+                id="message"
+                name="message"
+                rows="4"
+                required
+              ></textarea>
+            </div>
+            <button class="contactEnvoyer" type="submit">Envoyer</button>
+            <p class="contactStatut" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </section>
+    </main>
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@5/dist/email.min.js"></script>
+    <script src="../js/script.js"></script>
+    <script src="../js/contact-email.js"></script>
+  </body>
+</html>

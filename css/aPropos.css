@@ -1,0 +1,271 @@
+/* ? Page À propos */
+
+.aproposHero {
+  position: relative;
+  overflow: hidden;
+  box-sizing: border-box;
+  padding: 204px 50px 0;
+  min-height: 660px;
+}
+
+.aproposTitre {
+  position: relative;
+  z-index: 2;
+  margin: 0;
+  font-size: clamp(38px, 5.85vw, 75px);
+  font-weight: 500;
+  line-height: 1.05;
+  color: var(--color-primary);
+}
+
+.aproposIntro {
+  position: relative;
+  z-index: 2;
+  margin: 31px 0 0;
+  max-width: 810px;
+  font-size: clamp(18px, 2.35vw, 30px);
+  line-height: 1.1;
+}
+
+.feuilleDroiteHero {
+  top: 234px;
+  right: -8px;
+  width: 136px;
+  transform-origin: center right;
+  animation: leaf-right 1.1s 0.5s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.feuilleGaucheHero {
+  top: 481px;
+  left: -13px;
+  width: 143px;
+  transform-origin: bottom left;
+  animation: leaf-left 1.1s 0.35s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.aproposQui {
+  padding: 0 50px;
+  margin: 80px 0;
+}
+
+.aproposQuiTitre {
+  margin: 0;
+  font-size: clamp(30px, 3.75vw, 48px);
+  font-weight: 500;
+  line-height: 1;
+}
+
+.aproposPresentation {
+  position: relative;
+  overflow: hidden;
+  display: grid;
+  grid-template-columns: 565px 484px;
+  column-gap: 87px;
+  align-items: start;
+  padding: 51px 99px 49px 45px;
+  background-color: var(--color-accent-light);
+}
+
+.aproposPortrait {
+  display: block;
+  width: 100%;
+  height: 702px;
+  object-fit: cover;
+}
+
+.aproposBio {
+  padding-top: 53px;
+}
+
+.aproposBio p {
+  margin: 0 0 10px;
+  font-size: 20px;
+  line-height: 1.38;
+}
+
+.aproposEmail {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  width: 411px;
+  max-width: 100%;
+  height: 60px;
+  margin-top: 40px;
+  padding: 0 10px;
+  border: 2.5px solid var(--color-text);
+  border-radius: 30px;
+  font-size: 24px;
+  white-space: nowrap;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.aproposEmail:hover {
+  background-color: var(--color-secondary);
+  color: var(--color-background);
+}
+
+.aproposReseaux {
+  display: flex;
+  align-items: center;
+  gap: 17px;
+  margin-top: 16px;
+}
+
+.aproposReseaux a {
+  display: grid;
+  place-items: center;
+  box-sizing: border-box;
+  width: 57px;
+  height: 57px;
+  border: 2.5px solid var(--color-text);
+  border-radius: 50%;
+}
+
+.aproposReseaux img {
+  display: block;
+  width: 34px;
+  height: 34px;
+  transition: transform 0.2s ease;
+}
+
+.aproposReseaux a:nth-child(2) img {
+  width: 43px;
+  height: 43px;
+}
+
+.aproposReseaux a:hover img {
+  transform: translateY(-3px);
+}
+
+.feuilleDroiteBas {
+  position: absolute;
+  right: -35px;
+  bottom: 76px;
+  width: 143px;
+  pointer-events: none;
+}
+
+@media (max-width: 1024px) {
+  .aproposHero {
+    min-height: 520px;
+    padding: 120px 24px 0;
+  }
+
+  .aproposIntro {
+    max-width: 100%;
+  }
+
+  .feuilleDroiteHero {
+    top: 160px;
+    width: 110px;
+  }
+
+  .feuilleGaucheHero {
+    top: 420px;
+    width: 120px;
+  }
+
+  .aproposQui {
+    padding: 0 24px;
+    margin: 55px 0 60px;
+  }
+
+  .aproposPresentation {
+    grid-template-columns: minmax(0, 1fr);
+    row-gap: 40px;
+    padding: 40px 24px;
+  }
+
+  .aproposPortrait {
+    height: auto;
+    aspect-ratio: 565 / 702;
+  }
+
+  .aproposBio {
+    padding-top: 0;
+  }
+
+  .aproposBio p {
+    font-size: 18px;
+  }
+
+  .aproposEmail {
+    margin-top: 32px;
+    font-size: 18px;
+  }
+
+  .feuilleDroiteBas {
+    display: none;
+  }
+}
+
+@media (max-width: 600px) {
+  .aproposHero {
+    padding: 100px 18px 0;
+    min-height: 430px;
+  }
+
+  .aproposTitre {
+    font-size: 34px;
+  }
+
+  .aproposIntro {
+    margin-top: 20px;
+    font-size: 17px;
+    line-height: 1.25;
+  }
+
+  .aproposQui {
+    padding: 0 18px;
+    margin: 42px 0 44px;
+  }
+
+  .aproposQuiTitre {
+    font-size: 30px;
+  }
+
+  .aproposPresentation {
+    padding: 28px 18px 34px;
+    row-gap: 28px;
+  }
+
+  .aproposBio p {
+    font-size: 16px;
+  }
+
+  .aproposEmail {
+    height: 54px;
+    margin-top: 26px;
+    font-size: 15px;
+  }
+
+  .aproposReseaux {
+    gap: 14px;
+  }
+
+  .aproposReseaux a {
+    width: 48px;
+    height: 48px;
+  }
+
+  .aproposReseaux img {
+    width: 26px;
+    height: 26px;
+  }
+
+  .aproposReseaux a:nth-child(2) img {
+    width: 32px;
+    height: 32px;
+  }
+
+  .feuilleDroiteHero {
+    top: 104px;
+    width: 88px;
+  }
+
+  .feuilleGaucheHero {
+    top: 300px;
+    width: 92px;
+  }
+}

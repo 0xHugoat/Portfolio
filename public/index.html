@@ -6,25 +6,26 @@
     <title>Portfolio | Home</title>
     <link rel="stylesheet" href="../css/home.css" />
     <link rel="stylesheet" href="../css/annimationHome.css" />
+    <link rel="stylesheet" href="../css/responsive.css" />
   </head>
   <body>
     <header>
       <nav class="navigations">
         <div class="nameLink">
-          <a href="">PORTFOLIO</a>
+          <a href="index.html">PORTFOLIO</a>
         </div>
         <div class="btnLink">
-          <a href="">A-propos</a>
-          <a href="">Projets</a>
-          <a href="">Contact</a>
+          <a href="./a-propos.html">A-propos</a>
+          <a href="./projets.html">Projets</a>
+          <a href="./contact.html">Contact</a>
         </div>
       </nav>
     </header>
     <main>
       <section class="hero">
-        <img src="../assets/Vector.png" alt="" class="feuille feuille-gauche" />
+        <img src="../assets/feuille-hero-gauche.png" alt="" class="feuille feuille-gauche" />
         <img
-          src="../assets/feuille1.png"
+          src="../assets/feuille-hero-droite.png"
           alt=""
           class="feuille feuille-droite"
         />
@@ -38,7 +39,7 @@
         <div class="Scroll">
           <h1>Scroll for more</h1>
           <img
-            src="../assets/fleche-vers-le-bas 1.png"
+            src="../assets/fleche-bas.png"
             alt=""
             class="flecheScroll"
           />
@@ -52,7 +53,7 @@
           <div class="backgroundfleche">
             <a href=""
               ><img
-                src="../assets/fleche-droite (1) 1.png"
+                src="../assets/fleche-droite.png"
                 alt=""
                 class="flecheAPropos"
             /></a>
@@ -91,7 +92,7 @@
           </div>
         </div>
         <img
-          src="../assets/Grille de feuilles vertes minimalistes_r1_c1 1.png"
+          src="../assets/feuille-grille-gauche.png"
           alt=""
           class="feuille feuille-gauche2"
         />
@@ -113,7 +114,7 @@
             <div class="carousel-track" data-carousel-track>
               <article class="tech-card">
                 <div class="tech-card-header">
-                    <img src="../assets/Group 9.png" alt="">
+                    <img src="../assets/logo-html.png" alt="">
                     <h2>HTML</h2>
                 </div>
                 
@@ -121,42 +122,42 @@
               </article>
               <article class="tech-card">
                 <div class="tech-card-header">
-                  <img src="../assets/Group 8.png" alt="">
+                  <img src="../assets/logo-css.png" alt="">
                   <h2>CSS</h2>
                 </div>
                 <p>Le CSS permet de personnaliser l'apparence d'un site web. Il gère les couleurs,  la disposition des éléments et divers choses.</p>
               </article>
               <article class="tech-card">
                 <div class="tech-card-header">
-                  <img src="../assets/Group 5.png" alt="">
+                  <img src="../assets/logo-javascript.png" alt="">
                   <h2>JavaScript</h2>
                 </div>
                 <p>Le JavaScript rend un site web interactif et dynamique grâce aux animations et aux fonctionnalités.</p>
               </article>
               <article class="tech-card">
                 <div class="tech-card-header">
-                  <img src="../assets/Group 13.svg" alt="">
+                  <img src="../assets/logo-sql.svg" alt="">
                   <h2>SQL</h2>
                 </div>
                 <p>Le SQL (Structured Query Language) est le langage informatique standard utilisé pour communiquer avec les bases de données relationnelles</p>
               </article>
               <article class="tech-card">
                 <div class="tech-card-header">
-                  <img src="../assets/PHP Logo.svg" alt="">
+                  <img src="../assets/logo-php.svg" alt="">
                   <h2>PHP</h2>
                 </div>
                 <p>PHP (PHP: Hypertext Preprocessor) est un langage de programmation open source principalement conçu pour le développement web côté serveur</p>
               </article>
               <article class="tech-card">
                 <div class="tech-card-header">
-                  <img src="../assets/Vector.svg" alt="">
+                  <img src="../assets/logo-tailwind.svg" alt="">
                   <h2>TailWind</h2>
                 </div>
                 <p>Tailwind CSS est un framework CSS « utility-first » qui permet de concevoir des interfaces web directement dans le code HTML grâce à des classes utilitaires prédéfinies.</p>
               </article>
               <article class="tech-card">
                 <div class="tech-card-header">
-                  <img src="../assets/Git Logo.svg" alt="">
+                  <img src="../assets/logo-git.svg" alt="">
                   <h2>Git</h2>
                 </div>
                 <p>Git est un système de contrôle de version qui enregistre l'historique complet des modifications de vos fichiers de code, agissant comme une machine à remonter le temps pour vos projets.</p>
@@ -173,8 +174,8 @@
             <span aria-hidden="true">&#8594;</span>
           </button>
         </div>
-        <img src="../assets/Grille de feuilles vertes minimalistes_r1_c2 1.svg" alt="" class="feuille feuille-droite2" />
-        <img src="../assets/Feuille en forme de coeur.svg" alt="" class="feuille feuille-gauche3" />
+        <img src="../assets/feuille-grille-droite.svg" alt="" class="feuille feuille-droite2" />
+        <img src="../assets/feuille-coeur.svg" alt="" class="feuille feuille-gauche3" />
       </section>
       <section>
           <div class="TitleProjet">
@@ -182,14 +183,86 @@
             <div class="backgroundfleche">
               <a href=""
                 ><img
-                  src="../assets/fleche-droite (1) 1.png"
+                  src="../assets/fleche-droite.png"
                   alt=""
                   class="flecheProjet"
               /></a>
           </div>
         </div>
       </section>
+
+      <section class="projetsListe" aria-label="Galerie de mes projets">
+        <div class="projetsGrille">
+          <article class="projetCarte">
+            <h2 class="projetTitre">Take</h2>
+            <a href="" class="projetLien">
+              <img
+                src="../assets/projet-take.png"
+                alt="Aperçu du projet Take"
+              />
+            </a>
+          </article>
+          <article class="projetCarte">
+            <h2 class="projetTitre">Place Maker</h2>
+            <a href="" class="projetLien">
+              <img
+                src="../assets/projet-place-maker.png"
+                alt="Aperçu du projet Place Maker"
+              />
+            </a>
+          </article>
+          <article class="projetCarte">
+            <h2 class="projetTitre">Drum Pad</h2>
+            <a href="" class="projetLien">
+              <img
+                src="../assets/projet-drum-pad.png"
+                alt="Aperçu du projet Drum Pad"
+              />
+            </a>
+          </article>
+          <article class="projetCarte">
+            <h2 class="projetTitre">Clone insta</h2>
+            <a href="" class="projetLien">
+              <img
+                src="../assets/projet-insta.png"
+                alt="Aperçu du projet Clone insta"
+              />
+            </a>
+          </article>
+        </div>
+      </section>
+
+      <section class="madeInFrance">
+        <img src="../assets/globe-made-in-france.png" alt="" />
+        <p>Made in France</p>
+      </section>
     </main>
+
+    <footer class="footerContact">
+      <h2 class="footerTitre">Une envie de collaborer ?</h2>
+      <p class="footerTexte">
+        J'aimerais beaucoup donner vis à vos idées et envisager une
+        collaboration, répondre à vos questions ou simplement discuter.
+      </p>
+      <a class="footerContactLien" href="">
+        Contact <span aria-hidden="true">&#8594;</span>
+      </a>
+      <h3 class="footerReseauxTitre">Mes réseaux</h3>
+      <div class="footerReseaux">
+        <a href="" aria-label="Instagram">
+          <img src="../assets/icons/instagram.svg" alt="" />
+        </a>
+        <a href="" aria-label="LinkedIn">
+          <img src="../assets/icons/linkedin.svg" alt="" />
+        </a>
+        <a href="" aria-label="GitHub">
+          <img src="../assets/icons/github.svg" alt="" />
+        </a>
+        <a href="" aria-label="X">
+          <img src="../assets/icons/x.svg" alt="" />
+        </a>
+      </div>
+    </footer>
     <script src="../js/script.js"></script>
   </body>
 </html>
